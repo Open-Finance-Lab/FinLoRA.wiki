@@ -14,8 +14,6 @@ bash Miniconda3-latest-Linux-x86_64.sh
 clone the fin-llm repo and create the environment from environment.yml,
 ```
 conda env create -f environment.yml
-conda activate finenv
-jupyter lab
 ```
 
 ### Using Jupyter lab
