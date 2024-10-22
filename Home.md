@@ -11,10 +11,10 @@ Welcome to the fin-llm wiki!
 | XBRL Analytics           | TBD                                  | Eval data from COLING-2025-Regulations-Challenge |
 | Certificate Question     | TBD                                  | Eval data from COLING-2025-Regulations-Challenge |
 
-fpb: takala/financial_phrasebank
-fiqa: pauri32/fiqa-2018
-ngwi: oliverwang15/news_with_gpt_instructions
-zeroshot/twitter-financial-news-sentiment
+- fpb: takala/financial_phrasebank
+- fiqa: pauri32/fiqa-2018
+- ngwi: oliverwang15/news_with_gpt_instructions
+- zeroshot/twitter-financial-news-sentiment
 
 ### Models 
 
