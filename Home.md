@@ -38,6 +38,11 @@ Welcome to the fin-llm wiki!
 | meta-llama/Llama-3.1-8B-Instruct-8bits-r4| - | - | - | - | - | - |
 | meta-llama/Llama-3.1-8B-Instruct-8bits-r8| 0.8428 | 0.8331 | 0.8417 | 0.9090 | - | 0.8372 |
 
+#### Future data
+- Training vram usage, gpu hour, # of parameters
+- Model size and adaptor size
+- Evaluation inference speed
+
 ### Models 
 
 | Name                                  | # of parameters |
