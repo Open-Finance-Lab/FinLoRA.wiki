@@ -17,8 +17,6 @@ Welcome to the fin-llm wiki!
 
 ### Results
 
-# Evaluation Results
-
 #### Accuracy
 
 | Model | fiqa | fpb | headline | ner | nwgi | tfns |
