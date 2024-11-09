@@ -42,7 +42,7 @@ Welcome to the fin-llm wiki!
 - Finetuning vram usage, gpu hour, # of parameters
 - Model size and adaptor size
 - Evaluation inference speed
-- Training/Eval loss plot
+- Training/Eval loss convergence plot
 
 ### Models 
 
