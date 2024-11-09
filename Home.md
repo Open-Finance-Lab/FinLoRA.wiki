@@ -17,26 +17,28 @@ Welcome to the fin-llm wiki!
 
 ### Results
 
+# Evaluation Results
+
 #### Accuracy
 
 | Model | fiqa | fpb | headline | ner | nwgi | tfns |
 |------| --- | --- | --- | --- | --- | --- |
-| meta-llama/Llama-3.1-8B-Instruct (base) | 0.4545 | 0.7071 | 0.4537 | 0.4863 | 0.4598 | 0.7010 |
-| meta-llama/Llama-3.1-8B-Instruct-4bits-r4 | 0.7236 | 0.8647 | - | - | - | 0.8798 |
+| meta-llama/Llama-3.1-8B-Instruct--1bits-r-1 | 0.4655 | 0.6873 | 0.4534 | 0.4889 | 0.4658 | 0.6997 |
+| meta-llama/Llama-3.1-8B-Instruct-4bits-r4 | 0.7309 | 0.8630 | - | - | 0.8095 | 0.8827 |
 | meta-llama/Llama-3.1-8B-Instruct-4bits-r8 | - | - | - | - | - | - |
 | meta-llama/Llama-3.1-8B-Instruct-8bits-r4 | - | - | - | - | - | - |
-| meta-llama/Llama-3.1-8B-Instruct-8bits-r8 | 0.8364 | 0.8317 | 0.8350 | 0.9101 | - | 0.8338 |
+| meta-llama/Llama-3.1-8B-Instruct-8bits-r8 | 0.8036 | 0.8284 | 0.8334 | 0.9103 | 0.8396 | 0.8405 |
 
 
 #### F1 Score
 
 | Model | fiqa | fpb | headline | ner | nwgi | tfns |
 |------| --- | --- | --- | --- | --- | --- |
-| meta-llama/Llama-3.1-8B-Instruct (base)| 0.5416 | 0.6973 | 0.5570 | 0.5636 | 0.4064 | 0.6818 |
-| meta-llama/Llama-3.1-8B-Instruct-4bits-r4| 0.7742 | 0.8612 | - | - | - | 0.8797 |
+| meta-llama/Llama-3.1-8B-Instruct--1bits-r-1| 0.5571 | 0.6768 | 0.5576 | 0.5686 | 0.4117 | 0.6834 |
+| meta-llama/Llama-3.1-8B-Instruct-4bits-r4| 0.7811 | 0.8600 | - | - | 0.8029 | 0.8824 |
 | meta-llama/Llama-3.1-8B-Instruct-4bits-r8| - | - | - | - | - | - |
 | meta-llama/Llama-3.1-8B-Instruct-8bits-r4| - | - | - | - | - | - |
-| meta-llama/Llama-3.1-8B-Instruct-8bits-r8| 0.8428 | 0.8331 | 0.8417 | 0.9090 | - | 0.8372 |
+| meta-llama/Llama-3.1-8B-Instruct-8bits-r8| 0.8177 | 0.8302 | 0.8402 | 0.9095 | 0.8492 | 0.8436 |
 
 #### Future data
 - Finetuning vram usage, gpu hour, # of parameters
