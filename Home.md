@@ -15,7 +15,7 @@
 - tfns: zeroshot/twitter-financial-news-sentiment
 
 ### Todo list
-- [ ] Prepare XBRL datasets in train/test for all three XBRL tasks
+- [x] Prepare XBRL datasets in train/test for all three XBRL tasks
 - [ ] Initial testing on the three XBRL tasks on 8B and 70B
 - [ ] Finetune 8B (4 bit, 8bit quant), 70B (4 bit quant) on the three XBRL train dataset (concat together). 
 - [ ] Evaluate performance using test XBRL datasets for base model and finetuned model.
