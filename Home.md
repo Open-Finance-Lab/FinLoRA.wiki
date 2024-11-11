@@ -1,19 +1,25 @@
-Welcome to the fin-llm wiki!
-
-
 ### Tasks
 
-| Name                     | Train dataset                        | Test dataset                                     |
-| ------------------------ | ------------------------------------ | ------------------------------------------------ |
-| Sentiment Analysis       | FinGPT/fingpt-sentiment-train        | fpb, fiqa, tfns, nwgi                            |
-| Named Entity Recognition | FinGPT/fingpt-ner-cls (train split)  | FinGPT/fingpt-ner-cls (test split)               |
-| Headline classification  | FinGPT/fingpt-headline (train split) | FinGPT/fingpt-headline (test split)              |
-| XBRL Analytics           | XBRL QA dataset (train split)        | XBRL QA dataset (test split)                     |
+| Name                           | Train dataset                        | Test dataset                        | 
+|--------------------------------|--------------------------------------|-------------------------------------|
+| Sentiment Analysis (SA)        | FinGPT/fingpt-sentiment-train        | fpb, fiqa, tfns, nwgi               |
+| Named Entity Recognition (NER) | FinGPT/fingpt-ner-cls (train split)  | FinGPT/fingpt-ner-cls (test split)  |
+| Headline classification        | FinGPT/fingpt-headline (train split) | FinGPT/fingpt-headline (test split) |
+| XBRL tag extraction            | XBRL QA dataset (train split)        | XBRL QA dataset (test split)        |
+| XBRL value extraction          | XBRL QA dataset (train split)        | XBRL QA dataset (test split)        |
+| XBRL formula calculation       | XBRL QA dataset (train split)        | XBRL QA dataset (test split)        |
 
 - fpb: takala/financial_phrasebank
 - fiqa: pauri32/fiqa-2018
 - ngwi: oliverwang15/news_with_gpt_instructions
 - tfns: zeroshot/twitter-financial-news-sentiment
+
+### Todo list
+- [ ] Prepare XBRL datasets in train/test for all three XBRL tasks
+- [ ] Initial testing on the three XBRL tasks on 8B and 70B
+- [ ] Finetune 8B (4 bit, 8bit quant), 70B (4 bit quant) on the three XBRL train dataset (concat together). 
+- [ ] Evaluate performance using test XBRL datasets for base model and finetuned model.
+- [ ] Record inference speed and resource usage
 
 ### Results
 
