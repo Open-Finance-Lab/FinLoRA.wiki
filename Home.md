@@ -27,7 +27,7 @@
 
 | Model | fiqa | fpb | headline | ner | nwgi | tfns |
 |------| --- | --- | --- | --- | --- | --- |
-|state-spaces/mamba-130m-hf | | | 0.0185 | | |
+|state-spaces/mamba-130m-hf | | |  | 0.0185 | | | 
 | meta-llama/Llama-3.1-8B-Instruct  | 0.4655 | 0.6873 | 0.4534 | 0.4889 | 0.4658 | 0.6997 |
 | meta-llama/Llama-3.1-8B-Instruct-4bits-r4 | 0.7309 | 0.8630 | - | - | 0.8095 | 0.8827 |
 | meta-llama/Llama-3.1-8B-Instruct-4bits-r8 | - | - | - | - | - | - |
@@ -39,7 +39,7 @@
 
 | Model | fiqa | fpb | headline | ner | nwgi | tfns |
 |------| --- | --- | --- | --- | --- | --- |
-|state-spaces/mamba-130m-hf | | | 0.0205 | | |
+|state-spaces/mamba-130m-hf | | |  | 0.0205 | | | 
 | meta-llama/Llama-3.1-8B-Instruct | 0.5571 | 0.6768 | 0.5576 | 0.5686 | 0.4117 | 0.6834 |
 | meta-llama/Llama-3.1-8B-Instruct-4bits-r4| 0.7811 | 0.8600 | - | - | 0.8029 | 0.8824 |
 | meta-llama/Llama-3.1-8B-Instruct-4bits-r8| - | - | - | - | - | - |
